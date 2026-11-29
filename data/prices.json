@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-28",
+ "asof": "2026-11-29",
  "items": {
   "갤럭시 Z플립": {
    "ok": true,
@@ -89,7 +89,7 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
     },
     {
-     "shop": "하이마트",
+     "shop": "전자랜드",
      "price": 1598850,
      "ship_text": "무료배송",
      "ship": 0,
@@ -99,7 +99,7 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
     },
     {
-     "shop": "전자랜드",
+     "shop": "하이마트",
      "price": 1598850,
      "ship_text": "무료배송",
      "ship": 0,
@@ -119,7 +119,7 @@
    "n_sellers": 5,
    "sellers": [
     {
-     "shop": "G마켓",
+     "shop": "옥션",
      "price": 1546920,
      "ship_text": "무료배송",
      "ship": 0,
@@ -129,21 +129,11 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":true, \"quickDeliveryText \": \"평일 15:00까지 주문 시 \"}, \"reward \":[], \"type \": \"lowest \", \"bridgePageLink \": \"https://www.e"
     },
     {
-     "shop": "옥션",
+     "shop": "G마켓",
      "price": 1546920,
      "ship_text": "무료배송",
      "ship": 0,
      "total": 1546920,
-     "ship_known": true,
-     "card": "",
-     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":true, \"quickDeliveryText \": \"평일 15:00까지 주문 시 \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redire"
-    },
-    {
-     "shop": "11번가",
-     "price": 1546930,
-     "ship_text": "무료배송",
-     "ship": 0,
-     "total": 1546930,
      "ship_known": true,
      "card": "",
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":true, \"quickDeliveryText \": \"평일 15:00까지 주문 시 \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redire"
@@ -159,6 +149,16 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"isNaverPayPlus \":true, \"benefitPriceInfo \":{ \"benefitNameText \": \""
     },
     {
+     "shop": "11번가",
+     "price": 1593970,
+     "ship_text": "무료배송",
+     "ship": 0,
+     "total": 1593970,
+     "ship_known": true,
+     "card": "",
+     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":true, \"quickDeliveryText \": \"평일 15:00까지 주문 시 \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redire"
+    },
+    {
      "shop": "롯데ON",
      "price": 1619970,
      "ship_text": "무료배송",
@@ -166,7 +166,7 @@
      "total": 1619970,
      "ship_known": true,
      "card": "",
-     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":true, \"quickDeliveryText \": \"평일 15:00까지 주문 시 \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redire"
+     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
     }
    ],
    "check": "최저 판매가가 페이지가 밝힌 최저가와 일치"
@@ -249,6 +249,16 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
     },
     {
+     "shop": "이마트몰",
+     "price": 172180,
+     "ship_text": "무료배송",
+     "ship": 0,
+     "total": 172180,
+     "ship_known": true,
+     "card": "",
+     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":true, \"quickDeliveryText \": \"평일 14:00까지 주문 시 \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redire"
+    },
+    {
      "shop": "SSG.COM",
      "price": 172180,
      "ship_text": "무료배송",
@@ -260,16 +270,6 @@
     },
     {
      "shop": "신세계몰",
-     "price": 172180,
-     "ship_text": "무료배송",
-     "ship": 0,
-     "total": 172180,
-     "ship_known": true,
-     "card": "",
-     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":true, \"quickDeliveryText \": \"평일 14:00까지 주문 시 \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redire"
-    },
-    {
-     "shop": "이마트몰",
      "price": 172180,
      "ship_text": "무료배송",
      "ship": 0,
@@ -339,16 +339,6 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":true, \"quickDeliveryText \": \"평일 15:00까지 주문 시 \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redire"
     },
     {
-     "shop": "옥션",
-     "price": 419000,
-     "ship_text": "무료배송",
-     "ship": 0,
-     "total": 419000,
-     "ship_known": true,
-     "card": "",
-     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"badges \":[{ \"label \": \"인증 \", \"type \": \"certified \"}], \"bridgePageL"
-    },
-    {
      "shop": "현대Hmall",
      "price": 419000,
      "ship_text": "무료배송",
@@ -357,6 +347,16 @@
      "ship_known": true,
      "card": "",
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
+    },
+    {
+     "shop": "옥션",
+     "price": 419000,
+     "ship_text": "무료배송",
+     "ship": 0,
+     "total": 419000,
+     "ship_known": true,
+     "card": "",
+     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"badges \":[{ \"label \": \"인증 \", \"type \": \"certified \"}], \"bridgePageL"
     },
     {
      "shop": "YES24",
