@@ -1,31 +1,31 @@
 {
- "asof": "2026-12-15",
+ "asof": "2026-12-16",
  "threshold": 1,
- "market_common_z": -1.44,
+ "market_common_z": -1.21,
  "products": {
   "갤럭시 Z플립": {
    "mode": "score",
-   "score": 1.045,
-   "ratio": 1.71,
+   "score": 0.947,
+   "ratio": 1.56,
    "status": "진행(유지·확대)",
    "contrib": {
     "폴더블폰": {
-     "z_adj": 1.96,
+     "z_adj": 1.84,
      "weight": 0.33,
-     "part": 0.646
+     "part": 0.606
     },
     "플립폰": {
-     "z_adj": 1.6,
+     "z_adj": 1.36,
      "weight": 0.25,
-     "part": 0.399
+     "part": 0.341
     }
    },
-   "own_z": 1.12,
-   "score_ratio": 1.71,
-   "own_ratio": 1.12,
+   "own_z": 1.37,
+   "score_ratio": 1.56,
+   "own_ratio": 1.37,
    "trigger": "both",
    "ing_ratio": null,
-   "cat_ratio": 1.58,
+   "cat_ratio": 1.43,
    "layers": {
     "cat": [
      "폴더블폰",
@@ -36,34 +36,34 @@
    "last_event": "2026-12-08",
    "event": {
     "start": "2026-12-08",
-    "day_n": 8,
+    "day_n": 9,
     "peak": 2.09,
     "peak_day": "2026-12-11",
     "below": 0,
-    "prev": 2.04,
-    "phase": "지속"
+    "prev": 1.71,
+    "phase": "완화"
    },
    "competitors": {
     "label": "스마트폰",
     "items": [
      {
       "name": "아이폰",
-      "z": -0.12,
-      "pct": -6
+      "z": -0.07,
+      "pct": -4
      },
      {
       "name": "구글 픽셀",
-      "z": 1.91,
-      "pct": 57
+      "z": 1.9,
+      "pct": 58
      },
      {
       "name": "샤오미 폰",
-      "z": -0.2,
-      "pct": -9
+      "z": -0.27,
+      "pct": -11
      }
     ],
-    "median_z": -0.12,
-    "our_z": 1.12,
+    "median_z": -0.07,
+    "our_z": 1.37,
     "hot": [
      "구글 픽셀"
     ],
@@ -72,22 +72,22 @@
   },
   "갤럭시북": {
    "mode": "score",
-   "score": -0.188,
-   "ratio": -0.29,
+   "score": -0.302,
+   "ratio": -0.58,
    "status": "알림 없음",
    "contrib": {
     "대학생 노트북": {
-     "z_adj": -0.38,
+     "z_adj": -0.6,
      "weight": 0.5,
-     "part": -0.188
+     "part": -0.302
     }
    },
-   "own_z": -1.63,
-   "score_ratio": -0.29,
-   "own_ratio": -1.63,
+   "own_z": -1.57,
+   "score_ratio": -0.58,
+   "own_ratio": -1.57,
    "trigger": null,
    "ing_ratio": null,
-   "cat_ratio": -0.29,
+   "cat_ratio": -0.58,
    "layers": {
     "cat": [
      "대학생 노트북"
@@ -101,22 +101,22 @@
     "items": [
      {
       "name": "맥북",
-      "z": -0.1,
-      "pct": -4
+      "z": -0.07,
+      "pct": -3
      },
      {
       "name": "LG 그램",
-      "z": -0.69,
-      "pct": -14
+      "z": -0.58,
+      "pct": -12
      },
      {
       "name": "샤오미 노트북",
-      "z": 1.1,
-      "pct": 23
+      "z": 1.68,
+      "pct": 40
      }
     ],
-    "median_z": -0.1,
-    "our_z": -1.63,
+    "median_z": -0.07,
+    "our_z": -1.57,
     "hot": [
      "샤오미 노트북"
     ],
@@ -125,22 +125,22 @@
   },
   "갤럭시 버즈": {
    "mode": "score",
-   "score": 0.581,
-   "ratio": 2.46,
-   "status": "새 사건",
+   "score": 0.52,
+   "ratio": 2.18,
+   "status": "진행(유지·확대)",
    "contrib": {
     "이어폰": {
-     "z_adj": 2.64,
+     "z_adj": 2.37,
      "weight": 0.22,
-     "part": 0.581
+     "part": 0.52
     }
    },
-   "own_z": -1.05,
-   "score_ratio": 2.46,
-   "own_ratio": -1.05,
+   "own_z": -0.96,
+   "score_ratio": 2.18,
+   "own_ratio": -0.96,
    "trigger": "score",
    "ing_ratio": null,
-   "cat_ratio": 2.46,
+   "cat_ratio": 2.18,
    "layers": {
     "cat": [
      "이어폰"
@@ -150,34 +150,34 @@
    "last_event": "2026-12-15",
    "event": {
     "start": "2026-12-15",
-    "day_n": 1,
+    "day_n": 2,
     "peak": 2.46,
     "peak_day": "2026-12-15",
     "below": 0,
-    "prev": 0.43,
-    "phase": "시작"
+    "prev": 2.46,
+    "phase": "지속"
    },
    "competitors": {
     "label": "무선이어폰",
     "items": [
      {
       "name": "에어팟",
-      "z": 0.3,
+      "z": 0.32,
       "pct": 2
      },
      {
       "name": "소니 이어폰",
-      "z": -3.09,
-      "pct": -44
+      "z": -2.78,
+      "pct": -41
      },
      {
       "name": "샤오미 이어폰",
-      "z": 1.57,
-      "pct": 43
+      "z": 1.49,
+      "pct": 40
      }
     ],
-    "median_z": 0.3,
-    "our_z": -1.05,
+    "median_z": 0.32,
+    "our_z": -0.96,
     "hot": [
      "샤오미 이어폰"
     ],
@@ -186,16 +186,16 @@
   },
   "갤럭시 워치": {
    "mode": "score",
-   "score": -0.322,
-   "ratio": -0.32,
+   "score": -0.213,
+   "ratio": -0.21,
    "status": "알림 없음",
    "contrib": {},
-   "own_z": -0.32,
+   "own_z": -0.21,
    "score_ratio": null,
-   "own_ratio": -0.32,
+   "own_ratio": -0.21,
    "trigger": null,
    "ing_ratio": null,
-   "cat_ratio": -1.16,
+   "cat_ratio": -0.73,
    "layers": {
     "cat": [
      "스마트워치"
@@ -209,30 +209,30 @@
     "items": [
      {
       "name": "애플워치",
-      "z": 0.28,
+      "z": 0.3,
       "pct": 1
      },
      {
       "name": "샤오미 워치",
-      "z": -0.26,
-      "pct": -5
+      "z": -0.22,
+      "pct": -4
      },
      {
       "name": "가민",
-      "z": -0.8,
-      "pct": -22
+      "z": -0.78,
+      "pct": -21
      }
     ],
-    "median_z": -0.26,
-    "our_z": -0.32,
+    "median_z": -0.22,
+    "our_z": -0.21,
     "hot": [],
     "verdict": "경쟁·우리 모두 큰 변화 없음"
    }
   }
  },
  "reference": {
-  "삼성전자": -0.97,
-  "애플": 0.05,
-  "갤럭시": 0.15
+  "삼성전자": -0.89,
+  "애플": 0.07,
+  "갤럭시": 0.17
  }
 }
